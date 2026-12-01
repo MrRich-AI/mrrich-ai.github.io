@@ -9,3 +9,5 @@ Richard's single landing page with a tile per site. Students are never given thi
   Shield navy + gold, links to `https://dashboard-apb.pages.dev/teacher/`) is the **second** tile, after ESL Lessons.
 - **DASHBOARD copy (Nov 29 2026):** the DASHBOARD's navy menu lists every tile (Landing page ▾). Whenever a tile is added,
   renamed, moved or removed here, update the `LANDING` list in DASHBOARD-/teacher/index.html in the same step.
+- **TEMP tile (Richard, Dec 1 2026 — replaces "TEMP is never shown"):** TEMP (the test area, `https://temp-8pd.pages.dev/`) has the
+  last tile (theme `temp`) and is no longer in `HIDE`. It is also in the DASHBOARD's `LANDING` list.

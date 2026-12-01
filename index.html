@@ -227,6 +227,13 @@
   .th-stylus .t-num{color:#1c1b3a;opacity:1}
 
   /* ---------- default tile for new repos ---------- */
+  /* TEMP: test area (Dec 1 2026) */
+  .th-temp{color:#f8fafc;background:#0f172a;border:2px dashed #fde047}
+  .th-temp::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(135deg,#fde047 0 14px,#111827 14px 28px)}
+  .th-temp .t-title{font-weight:900;font-size:2rem;letter-spacing:.14em;margin-top:8px}
+  .th-temp .t-sub{color:#cbd5e1}
+  .th-temp .t-go{background:#fde047;color:#111827;font-weight:800;border-radius:8px}
+  .th-temp .t-num{color:#fde047;opacity:1;top:18px}
   .th-new{color:#f5f7fa;background:#1b1f27;border:1.5px solid #2c3240}
   .th-new .t-title{font-weight:800;font-size:1.5rem;word-break:break-word}
   .th-new .t-sub{color:#a9b1c0}
@@ -468,7 +475,8 @@
     "WRITING-INPUTS": "https://mrrich-ai-writing.pages.dev/",
     SCRIBE:     "https://mrrich-ai-scribe.pages.dev/",
     STYLUS:     "https://stylus-44w.pages.dev/",
-    "DASHBOARD-": "https://dashboard-apb.pages.dev/teacher/"   // DASHBOARD (the student HUB is the site's root)
+    "DASHBOARD-": "https://dashboard-apb.pages.dev/teacher/",  // DASHBOARD (the student HUB is the site's root)
+    TEMP:       "https://temp-8pd.pages.dev/"
   };
 
   // Tile order and designs. Edit titles/subtitles here.
@@ -487,11 +495,12 @@
     { repo:"SCRIBE",     theme:"scribe",  title:"SCRIBE",                      sub:"Choose your class, then a writing task." },
     { repo:"MARKS",      theme:"marks",   title:"Royal International School",  sub:"Student Marks" },
     { repo:"Aden-Mia",   theme:"new",     title:"Aden &amp; Mia's Games",       sub:"Maps, continents and elements." },
-    { repo:"STYLUS",     theme:"stylus",  title:"Stylus",                      sub:"Teacher Portal and the writing Diagnostic." }
+    { repo:"STYLUS",     theme:"stylus",  title:"Stylus",                      sub:"Teacher Portal and the writing Diagnostic." },
+    { repo:"TEMP",       theme:"temp",    title:"TEMP",                        sub:"Test area: samples and try-outs before the real build." }
   ];
 
   // Repos never shown (the homepage repo itself is always hidden too).
-  const HIDE = ["mrrich-ai.github.io", "TEMP"];
+  const HIDE = ["mrrich-ai.github.io"];
 
   const grid = document.getElementById("grid");
   const status = document.getElementById("status");
