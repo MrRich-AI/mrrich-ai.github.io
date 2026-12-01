@@ -67,7 +67,7 @@
   .tile .t-go::after{content:"\2192"}
   .tile .t-num{position:absolute;top:12px;right:14px;z-index:1;font-size:.75rem;font-weight:800;letter-spacing:.08em;opacity:.7}
 
-  /* ---------- DASHBOARD- (Royal Shield: navy #0d2257 + gold #d4a52a, the student dashboard's S1 look) ---------- */
+  /* ---------- DASHBOARD- (Royal Shield: navy #0d2257 + gold #d4a52a, the student HUB's S1 look) ---------- */
   .th-dash{color:#fff;font-family:Inter,"Segoe UI",system-ui,sans-serif;background:linear-gradient(160deg,#0d2257 0%,#16357f 100%);border-bottom:4px solid #d4a52a}
   .th-dash .s-head{position:relative;z-index:1;display:flex;align-items:center;gap:14px}
   .th-dash .s-crest{flex:0 0 40px;height:48px;background:#d4a52a;clip-path:polygon(0 0,100% 0,100% 60%,50% 100%,0 60%);display:flex;justify-content:center;padding-top:9px;font-weight:800;color:#0d2257;font-size:1.05rem}
@@ -468,13 +468,13 @@
     "WRITING-INPUTS": "https://mrrich-ai-writing.pages.dev/",
     SCRIBE:     "https://mrrich-ai-scribe.pages.dev/",
     STYLUS:     "https://stylus-44w.pages.dev/",
-    "DASHBOARD-": "https://dashboard-apb.pages.dev/teacher/"   // Teacher Hub (the student page is the site's root)
+    "DASHBOARD-": "https://dashboard-apb.pages.dev/teacher/"   // DASHBOARD (the student HUB is the site's root)
   };
 
   // Tile order and designs. Edit titles/subtitles here.
   const FIXED = [
     { repo:"LESSONS",    theme:"lessons", title:"ESL Lessons",                 sub:"Choose your unit to see its lessons." },
-    { repo:"DASHBOARD-", theme:"dash",    title:"Teacher Hub",                 sub:"Post tasks and deadlines; see who has finished. Students use the student dashboard." },
+    { repo:"DASHBOARD-", theme:"dash",    title:"DASHBOARD",                   sub:"Post tasks and deadlines; see who has finished. Students use the HUB." },
     { repo:"INCLASS",    theme:"inclass", title:"In-Class <em>Activities</em>", sub:"Pick a grade or Test Review, then an activity." },
     { repo:"Games",      theme:"games",   title:"IGCSE ESL Games",             sub:"Vocabulary and grammar games by unit." },
     { repo:"VOCAB",      theme:"vocab",   title:"Mr. Rich's Vocabulary",       sub:"Study, practise and play vocabulary decks." },
@@ -514,7 +514,7 @@
     if (cfg.theme === "dash") {
       return '<a class="tile th-dash" href="' + esc(url) + '">' + num +
         '<div><div class="s-head"><span class="s-crest" aria-hidden="true">R</span>' +
-        '<div><span class="s-kicker">Student dashboard \u00b7 Mr. Rich</span><h2 class="t-title">' + cfg.title + '</h2></div></div>' +
+        '<div><span class="s-kicker">Teacher page \u00b7 Mr. Rich</span><h2 class="t-title">' + cfg.title + '</h2></div></div>' +
         '<p class="t-sub">' + esc(cfg.sub) + '</p></div>' + go + '<span class="s-ring" aria-hidden="true"></span></a>';
     }
     if (cfg.theme === "docs") {
